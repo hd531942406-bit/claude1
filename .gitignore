@@ -1,0 +1,54 @@
+# 忽略所有文件
+/*
+
+# 取消忽略特定文件
+!/.gitignore
+!/CLAUDE.md
+!/.claude/
+/.claude/backups/
+/.claude/projects/
+/.claude/scheduled-tasks/
+/.claude/workspace/
+/.claude/logs/
+
+# 允许的 .claude 内容
+!.claude/settings.json
+!.claude/settings.local.json
+
+# 取消忽略项目文件夹（修改下方为你需要的目录）
+# !/projects/
+# !/src/
+# !/scripts/
+
+# Windows 系统目录
+/AppData/
+/Application Data/
+/Contacts/
+/Cookies/
+/Desktop/
+/Documents/
+/Downloads/
+/Favorites/
+/Links/
+/Local Settings/
+/Music/
+/My Documents/
+/NetHood/
+/OneDrive/
+/Pictures/
+/PrintHood/
+/Recent/
+/Saved Games/
+/Searches/
+/SendTo/
+/Templates/
+/Videos/
+/WPS Cloud Files/
+/WPSDrive/
+/「开始」菜单/
+
+# 系统和隐藏文件
+.claude.json
+.claude.json.backup
+.npmrc
+*.log
